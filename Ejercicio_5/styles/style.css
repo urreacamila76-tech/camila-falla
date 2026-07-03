@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: aliceblue;
+}
+header{
+    background-color: lightcoral;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{   
+    background-color: lightcoral;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.columna1{
+    background-color: lightsteelblue;
+    width: 100vh;
+    height: 70vh;
+}
+.columna2{
+    background-color: lightgreen;
+    width: 200vh;
+    height: 70vh;
+}
+h2{
+    background-color: lightsteelblue;
+    margin: 20px;
+}
+.titulo-post{
+    background-color: lightgreen;
+    margin: 20px 0px;
+}
+p{
+    background-color: lightgreen;
+}
+
+footer{
+    background-color: lightcoral;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.texto-foo{
+    background-color: lightcoral;
+    font-size: 30px;
+}

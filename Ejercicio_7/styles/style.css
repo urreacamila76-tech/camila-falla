@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display:flex;
+    justify-content:center;
+    background: #ffffff;
+}
+
+.contenedor{
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    background: #ff7b73;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1{
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 14px;
+}
+
+nav{
+    background: #20c4a4;
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-right:20px;
+    font-size:14px;
+}
+
+.menu-izq,
+.menu-der{
+    display:flex;
+}
+
+main{
+    display:flex;
+}
+
+aside{
+    flex:30%;
+    background: #f2f2f2;
+    padding:15px;
+}
+
+aside h2{
+    margin-bottom:15px;
+}
+
+.img-grande{
+    height:300px;
+    background:#d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:gray;
+    margin-bottom:15px;
+}
+
+.img-pequeña{
+    height: 100px;
+    background: #d9d9d9;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    color: gray;
+    margin-top:15px;
+}
+
+section{
+    flex:70%;
+    padding:15px;
+}
+
+article{
+    margin-bottom:40px;
+}
+
+article h2{
+    margin-bottom:10px;
+}
+
+article p{
+    margin:10px 0;
+}
+
+.banner{
+    height:200px;
+    background: #d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color: gray;
+    font-size: 40px;
+    margin:15px 0;
+}
+
+footer{
+    background: #d9d9d9;
+    text-align:center;
+    padding:20px;
+    margin-top:auto;
+}
+
+@media(max-width:768px){
+    main{
+        flex-direction:column;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+}

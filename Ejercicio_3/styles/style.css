@@ -1,0 +1,30 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background-color: rgb(159, 159, 159);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.caja{
+    width: 400px;
+    padding: 25px;
+    background: white;
+}
+.colu{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+h2{
+    margin-bottom: 15px;
+}
+
+p{
+    line-height: 1.6;
+}
